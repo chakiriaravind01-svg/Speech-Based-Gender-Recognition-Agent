@@ -1,0 +1,2 @@
+timestamp,prediction,confidence,feature_values
+2026-07-07 06:33:52,Male,0.58,"{'meanfreq': 0.01, 'sd': -0.004, 'median': 0.002, 'Q25': 0.002, 'Q75': 0.002, 'IQR': 0.002, 'skew': -0.002, 'kurt': 0.002, 'sp.ent': 0.003, 'sfm': 0.002, 'mode': 0.002, 'centroid': 0.001, 'peakf': 0.002, 'meanfun': 0.002, 'minfun': 0.001, 'maxfun': 0.002, 'meandom': 0.001, 'mindom': 0.0, 'maxdom': 0.001, 'dfrange': 0.0, 'modindx': 0.001}"
